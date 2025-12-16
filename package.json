@@ -7,7 +7,7 @@
     "node": "^20.19.0 || >=22.12.0"
   },
   "scripts": {
-    "test:unit": "vitest --inspect --no-file-parallelism"
+    "test:unit": "vitest --inspect-brk --no-file-parallelism"
   },
   "dependencies": {
     "vue": "^3.5.25"
